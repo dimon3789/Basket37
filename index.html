@@ -489,6 +489,12 @@
       animation: pulseDanger 0.9s infinite;
     }
   </style>
+<!-- Подключение VK Bridge -->
+<script src="https://unpkg.com"></script>
+<script>
+  // Инициализация приложения ВКонтакте
+  vkBridge.send('VKWebAppInit');
+</script>
 </head>
 <body class="relative overflow-hidden">
 
